@@ -263,7 +263,7 @@ def login_page():
         st.markdown(f"""
             <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 2rem;">
                 <img src="data:image/png;base64,{img_b64}" style="width: 60%; max-width: 350px; height: auto;">
-                <h3 style="text-align: center; margin-top: 1rem; color: #333;">Torre Tagle IA</h3>
+                <h3 style="text-align: center; margin-top: 1rem; color: #333;">Portal de IA del MRE</h3>
             </div>
         """, unsafe_allow_html=True)
         
